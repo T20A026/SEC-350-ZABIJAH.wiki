@@ -1,7 +1,3 @@
-# Threat Hunting
-
-## APT 22; Code name: Suckfly
-
 ### Setting up vsftp server:
 
 This installation is assuming you are using a Ubuntu server
