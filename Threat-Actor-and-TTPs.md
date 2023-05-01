@@ -6,13 +6,21 @@ The threat group chosen for this project is APT22. This APT is a well known Chin
 APT22 not only uses Malware to steal this data, but they also steal certificates in a fashion much like the older APT “Blackfly” did and similar practices are used by APT “Greyfly”; Both of which are thought to share  group members with APT 22, “Suckfly”. We plan to harden a network to protect  these vectors, against attack methods used by APT22. Methods we intend to implement include logging focused on Certificates  and access to them, and employing strong Intrusion prevention presence and web security to prevent reverse shells, and XSS. 
 
 Example of APT22 Attack Lifecycle(AKA, What we will be preventing):
-Identify a target
-Previous attacks have shown that APT22 targets organizations and groups with open source/public information
-Leverage a known vulnerability
-In a past attack, APT22 leveraged a vulnerability on Windows and installed the Nidiran backdoor on target systems.
-Gain access to the internal network and move laterally
-Expand the foothold
+
+* Identify a target:
+
+* Previous attacks have shown that APT22 targets organizations and groups with open source/public information
+
+* Leverage a known vulnerability
+
+* In a past attack, APT22 leveraged a vulnerability on Windows and installed the Nidiran backdoor on target systems.
+
+* Gain access to the internal network and move laterally
+
+* Expand the foothold
+
 APT22 has been known to scan a network for open and unsecured ports on the target network to expand a foothold
+
 Exfiltrate information from the target network onto APT22s own infrastructure through means such as the implemented back door.
 
 
