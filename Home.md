@@ -9,6 +9,7 @@ Welcome to the SEC-350-ZABIJAH wiki! Here you can find documentation on our Fina
 
 # Exploitation
 - [Stealing Files]()
+- [Lateral Movement Attempt]()
 
 # Detection Method
 - [Windows Folder Access Logging](https://github.com/T20A026/SEC-350-ZABIJAH/wiki/Windows-Folder-Access-Auditing)
