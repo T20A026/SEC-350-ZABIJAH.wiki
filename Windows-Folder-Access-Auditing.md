@@ -54,4 +54,4 @@ If you click on them you should see an entry like this:
 
 ![image](https://user-images.githubusercontent.com/70958837/235376300-73ce390d-4ac2-472d-a3aa-cabd84175ebd.png)
 
-This Shows the user, and the Folder that was accessed 
+This Shows the folder that was accessed and the user that accessed it. 
