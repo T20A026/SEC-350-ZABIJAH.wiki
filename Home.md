@@ -12,7 +12,7 @@ Welcome to the SEC-350-ZABIJAH wiki! Here you can find documentation on our Fina
 
 # Detection Method
 - [Windows Folder Access Logging](https://github.com/T20A026/SEC-350-ZABIJAH/wiki/Windows-Folder-Access-Auditing)
-- [Wazuh Folder Access Logging](https://github.com/T20A026/SEC-350-ZABIJAH/wiki/Wazuh-Folder-Access-(Unsuccessful)
+- [Wazuh Folder Access Logging](https://github.com/T20A026/SEC-350-ZABIJAH/wiki/Wazuh-Folder-Access-(Unsuccessful))
 
 # Roles and Responsibilities
 - [Zach and Abijah Roles]()
