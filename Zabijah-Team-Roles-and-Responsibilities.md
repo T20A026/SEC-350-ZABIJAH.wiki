@@ -11,3 +11,21 @@ This page will explain the contributions that each team member made to the proje
 
 # Abijah Buttendorf
 ## FTP Server Configuration
+- Installed vsftp
+  - Created FTP user
+  - Configured default ftp root directory
+  - Configured anonymous ftp access
+  - Configured Vulnerable Folders
+## 
+- Configured Windows Folder Auditing
+  - Configured GPO
+  - Changed Folder Permissions
+  - Folder Audit Policies
+  - Broke windows AD Connection to wks1
+## Worked on Wazuh Configuration
+  - Configured Windows Logging
+  - Configured Windows Event Subscriptions
+  - Windows Firewall Config
+  - Researched alternatives 
+## Attack vector planning
+
