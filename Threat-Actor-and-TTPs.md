@@ -7,36 +7,36 @@ APT22 not only uses Malware to steal this data, but they also steal certificates
 
 Example of APT22 Attack Lifecycle(AKA, What we will be preventing):
 
-* Identify a target:
+- Identify a target:
 
-  * Previous attacks have shown that APT22 targets organizations and groups with open source/public information
+  - Previous attacks have shown that APT22 targets organizations and groups with open source/public information
 
-* Leverage a known vulnerability
+- Leverage a known vulnerability
 
-  * In a past attack, APT22 leveraged a vulnerability on Windows and installed the Nidiran backdoor on target systems.
+  - In a past attack, APT22 leveraged a vulnerability on Windows and installed the Nidiran backdoor on target systems.
 
-* Gain access to the internal network and move laterally
+- Gain access to the internal network and move laterally
 
-* Expand the foothold
+- Expand the foothold
 
-  * APT22 has been known to scan a network for open and unsecured ports on the target network to expand a foothold
+  - APT22 has been known to scan a network for open and unsecured ports on the target network to expand a foothold
 
-* Exfiltrate information from the target network onto APT22s own infrastructure through means such as the implemented back door.
+- Exfiltrate information from the target network onto APT22s own infrastructure through means such as the implemented back door.
 
 ## Overview of TTPs Used by APT22
 Below are TTPs used by APT22 and how we attempted to replicate them:
 - Identify a target(APT22 targets open source targets)
-  - 
+  - We are the attacker and target in this project. An nmap scan would expose our systems as targets to a threat actor. They would see ports 80 and 21 open on the server.
 - Leverage a known vulnerability
-  - 
+  - The Misconfigured Alias vulnerability is known and that is what we used in this project.
 - Move laterally
-  - 
+  - We attempted lateral movement, but due to one of our systems completely breaking, we were unable to do so
 - Expand the Foothold
-  - 
+  - We uploaded a backdoor file to the target systems by utilizing a folder permissions vulnerability on the FTP server, just like APT22 would, in order to expand our foothold.
 - Exfiltrate information from the target network
-  - 
+  - Through directory traversal on the website, we were able to exfiltrate data off of the web server, such as a wireguard configuration file.
 
-Resources:
+## Resources:
 
 Mandiant APT Article:
 https://www.mandiant.com/resources/insights/apt-groups
