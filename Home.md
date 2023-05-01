@@ -13,4 +13,4 @@ Welcome to the SEC-350-ZABIJAH wiki! Here you can find documentation on our Fina
 # Detection Method
 
 # Roles and Responsibilities
-- [Zach and Abijah Roles]
+- [Zach and Abijah Roles]()
