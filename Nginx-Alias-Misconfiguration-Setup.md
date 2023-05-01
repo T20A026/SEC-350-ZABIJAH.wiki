@@ -30,8 +30,11 @@ When someone navigates to 172.16.50.3/website, they are taken to /var/www/html/z
 ![image](https://user-images.githubusercontent.com/70924115/235384590-3bf32d11-f1bc-43f6-b827-b3d94a76c83b.png)
 
 ## PHP on Nginx:
-- To install php for use with Nginx, use the command
+- To install php for use with Nginx, use the command ```sudo apt-get install php8.1-fpm -y```
+- Ensure that PHP is running with the command ```sudo systemctl status php8.1-fpm```
+- Next, update the /etc/nginx/sites-enabled/default file by addind "index.php" to the list of index files.
+- Restart nginx using ```systemctl resatart nginx```
 
 ## Resources:
 - https://www.acunetix.com/vulnerabilities/web/path-traversal-via-misconfigured-nginx-alias/
-- 
+- https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Nginx-PHP-FPM-config-example
