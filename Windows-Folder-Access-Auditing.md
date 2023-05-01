@@ -5,32 +5,32 @@ Configuring Windows folder access logging
 
 ***
 
-### Enable Auditing:
+### How to Enable Auditing:
 
-First open your windows GPO Editor on the target system:
+- First open your windows GPO Editor on the target system:
 
-Navigate to /Local Computer Policy/Computer Configuration/Windows Settings/Security Settings/Local Policies/Audit Policy
+- Navigate to /Local Computer Policy/Computer Configuration/Windows Settings/Security Settings/Local Policies/Audit Policy
 
-From that pane select "Audit object access" and enable both Success and Failure
+- From that pane select "Audit object access" and enable both Success and Failure
 
-Now go to the folder you want to log
+- Now go to the folder you want to log
 
-Right Click, go to properties, Then select Security Tab, then Advanced
+- Right Click, go to properties, Then select Security Tab, then Advanced
 
-Then Select the Auditing Tab, and click continue
+- Then Select the Auditing Tab, and click continue
 
-Then add a new entry with the following Settings:
+- Then add a new entry with the following Settings:
 
-Principal: Users
+  - Principal: Users
 
-Select the Permissions, to audit log
+- Select the Permissions, to audit log
 
 Example of Audit policy location, and configuration:
 
 ![image](https://user-images.githubusercontent.com/70958837/235376286-784cbd78-78c9-4ea2-a569-234978f0ed85.png)
 
 
-Then click OK, Apply, OK, and exit the window.
+- Then click OK, Apply, OK, and exit the window.
 
 ***
 
@@ -38,15 +38,15 @@ Then click OK, Apply, OK, and exit the window.
 
 Now to check that out policy is working:
 
-Open the folder we are logging a few times
+- Open the folder we are logging a few times
 
-Open windows Event Viewer
+- Open windows Event Viewer
 
-Navigate to /Event Viewer/Windows Logs/Security
+- Navigate to /Event Viewer/Windows Logs/Security
 
-Now click "Filter Current Log" on the right
+- Now click "Filter Current Log" on the right
 
-Select the "Information" checkbox and set the ID to 4663, the windows folder audit ID
+- Select the "Information" checkbox and set the ID to 4663, the windows folder audit ID
 
 You should now see a few events in the viewer with the 4664 ID
 
