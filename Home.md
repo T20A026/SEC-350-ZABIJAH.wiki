@@ -5,6 +5,7 @@ Welcome to the SEC-350-ZABIJAH wiki! Here you can find documentation on our Fina
 
 # Environment Setup
 - [Nginx Alias Misconfiguration](https://github.com/T20A026/SEC-350-ZABIJAH/wiki/Nginx-Alias-Misconfiguration-Setup)
+- [Vulnerable FTP Setup](https://github.com/T20A026/SEC-350-ZABIJAH/wiki/Vulnrable-FTP)
 
 # Exploitation
 - [Stealing Files]()
