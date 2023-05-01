@@ -25,6 +25,7 @@ This page will explain the contributions that each team member made to the proje
 
 ## Planning and Methodology
 - Zachary and Abijah discussed the approaches they would take to the project, including attack vectors and vulnerability exploitation as well as logging and detection.
+***
 
 # Abijah Buttendorf
 ## FTP Server Configuration
