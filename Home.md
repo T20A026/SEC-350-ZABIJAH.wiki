@@ -8,7 +8,7 @@ Welcome to the SEC-350-ZABIJAH wiki! Here you can find documentation on our Fina
 - [Vulnerable FTP Setup](https://github.com/T20A026/SEC-350-ZABIJAH/wiki/Vulnrable-FTP)
 
 # Exploitation
-- [Stealing Files]()
+- [Stealing Files](https://github.com/T20A026/SEC-350-ZABIJAH/wiki/Exfiltrating-Files)
 - [Lateral Movement Attempt](https://github.com/T20A026/SEC-350-ZABIJAH/wiki/Attempted-Lateral-Movement)
 
 # Detection Method
