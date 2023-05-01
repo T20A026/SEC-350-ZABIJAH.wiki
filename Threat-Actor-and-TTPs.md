@@ -9,24 +9,32 @@ Example of APT22 Attack Lifecycle(AKA, What we will be preventing):
 
 * Identify a target:
 
-* Previous attacks have shown that APT22 targets organizations and groups with open source/public information
+  * Previous attacks have shown that APT22 targets organizations and groups with open source/public information
 
 * Leverage a known vulnerability
 
-* In a past attack, APT22 leveraged a vulnerability on Windows and installed the Nidiran backdoor on target systems.
+  * In a past attack, APT22 leveraged a vulnerability on Windows and installed the Nidiran backdoor on target systems.
 
 * Gain access to the internal network and move laterally
 
 * Expand the foothold
 
-APT22 has been known to scan a network for open and unsecured ports on the target network to expand a foothold
+  * APT22 has been known to scan a network for open and unsecured ports on the target network to expand a foothold
 
-Exfiltrate information from the target network onto APT22s own infrastructure through means such as the implemented back door.
-
+* Exfiltrate information from the target network onto APT22s own infrastructure through means such as the implemented back door.
 
 ## Overview of TTPs Used by APT22
-
-
+Below are TTPs used by APT22 and how we attempted to replicate them:
+- Identify a target(APT22 targets open source targets)
+  - 
+- Leverage a known vulnerability
+  - 
+- Move laterally
+  - 
+- Expand the Foothold
+  - 
+- Exfiltrate information from the target network
+  - 
 
 Resources:
 
