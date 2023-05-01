@@ -11,6 +11,8 @@ Welcome to the SEC-350-ZABIJAH wiki! Here you can find documentation on our Fina
 - [Stealing Files]()
 
 # Detection Method
+- [Windows Folder Access Logging]()
+- [Wazuh Folder Access Logging]()
 
 # Roles and Responsibilities
 - [Zach and Abijah Roles]()
